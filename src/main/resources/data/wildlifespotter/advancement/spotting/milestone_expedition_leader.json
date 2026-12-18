@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/milestone_seasoned_tracker",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "Expedition Leader"
+    },
+    "description": {
+      "text": "Spot 75 animals through a spyglass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/expedition_leader"
+    ]
+  }
+}

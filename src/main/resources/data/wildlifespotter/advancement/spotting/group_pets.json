@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "display": {
+    "icon": {
+      "id": "cozys-improved-cats:cat_treat"
+    },
+    "title": {
+      "text": "Best Friends"
+    },
+    "description": {
+      "text": "Spot a cat, parrot and wolf"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/pets"
+    ]
+  }
+}

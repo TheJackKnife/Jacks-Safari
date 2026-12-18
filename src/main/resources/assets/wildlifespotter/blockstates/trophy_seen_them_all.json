@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wildlifespotter:block/trophy_seen_them_all"
+    },
+    "facing=south": {
+      "model": "wildlifespotter:block/trophy_seen_them_all",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wildlifespotter:block/trophy_seen_them_all",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "wildlifespotter:block/trophy_seen_them_all",
+      "y": 90
+    }
+  }
+}

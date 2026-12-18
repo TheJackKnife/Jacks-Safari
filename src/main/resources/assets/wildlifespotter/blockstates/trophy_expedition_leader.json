@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wildlifespotter:block/trophy_expedition_leader"
+    },
+    "facing=south": {
+      "model": "wildlifespotter:block/trophy_expedition_leader",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wildlifespotter:block/trophy_expedition_leader",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "wildlifespotter:block/trophy_expedition_leader",
+      "y": 90
+    }
+  }
+}

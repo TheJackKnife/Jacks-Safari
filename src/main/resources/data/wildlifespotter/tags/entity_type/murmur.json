@@ -1,0 +1,9 @@
+{
+  "values": [
+    "alexsmobs:murmur",
+    {
+      "id": "alexsmobs:murmur_head",
+      "required": false
+    }
+  ]
+}

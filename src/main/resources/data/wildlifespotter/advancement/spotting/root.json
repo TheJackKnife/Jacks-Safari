@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "Jack's Safari"
+    },
+    "description": {
+      "text": "Open your Jack's Safari Guide"
+    },
+    "background": "alexsmobs:advancement_background",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "opened_guide": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

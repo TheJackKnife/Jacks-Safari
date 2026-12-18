@@ -1,0 +1,9 @@
+{
+  "values": [
+    "alexsmobs:void_worm",
+    {
+      "id": "alexsmobs:void_worm_part",
+      "required": false
+    }
+  ]
+}

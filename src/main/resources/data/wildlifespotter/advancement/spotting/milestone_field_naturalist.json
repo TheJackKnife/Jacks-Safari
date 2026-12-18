@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/milestone_animal_lover",
+  "display": {
+    "icon": {
+      "id": "naturescompass:naturescompass"
+    },
+    "title": {
+      "text": "Field Naturalist"
+    },
+    "description": {
+      "text": "Spot 25 animals through a spyglass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/field_naturalist"
+    ]
+  }
+}

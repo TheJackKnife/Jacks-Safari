@@ -1,0 +1,9 @@
+{
+  "values": [
+    "alexsmobs:anaconda",
+    {
+      "id": "alexsmobs:anaconda_part",
+      "required": false
+    }
+  ]
+}
