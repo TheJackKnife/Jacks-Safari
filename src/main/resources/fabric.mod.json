@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "wildlifespotter",
+  "version": "2026.12.06",
+  "name": "Jack's Safari",
+  "description": "Adds an advancement for each of 89 Alex's Mobs creatures and 35 vanilla animals, earned by looking at it through a spyglass, with rewards for milestones (1/10/25/50/75/124) and animal groups.",
+  "authors": [
+    "Jack"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "jack.wildlifespotter.Trophies"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "wildlifespotter.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "alexsmobs": "*"
+  }
+}

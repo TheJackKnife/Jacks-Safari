@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:lead"
+    },
+    "title": {
+      "text": "First Sighting"
+    },
+    "description": {
+      "text": "Spot 1 animal through a spyglass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/first_sighting"
+    ]
+  }
+}

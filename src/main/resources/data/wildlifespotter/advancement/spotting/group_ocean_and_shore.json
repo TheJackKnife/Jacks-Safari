@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": {
+      "text": "Sea Watcher"
+    },
+    "description": {
+      "text": "Spot every Alex's Mobs ocean and shore animal"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/ocean_and_shore"
+    ]
+  }
+}

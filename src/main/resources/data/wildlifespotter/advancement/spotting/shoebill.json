@@ -1,0 +1,59 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "rewards": {
+    "function": "wildlifespotter:recount"
+  },
+  "display": {
+    "icon": {
+      "id": "alexsmobs:tab_icon",
+      "components": {
+        "minecraft:custom_data": {
+          "DisplayEntityType": "alexsmobs:shoebill",
+          "WildlifeSpotter": true,
+          "DisplayMobScale": 0.6
+        }
+      }
+    },
+    "title": {
+      "text": "Spotted: ",
+      "extra": [
+        {
+          "translate": "entity.alexsmobs.shoebill"
+        }
+      ]
+    },
+    "description": {
+      "text": "Look at one through a spyglass"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "spotted": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific/player": {
+              "looking_at": {
+                "entity_type": "#wildlifespotter:shoebill"
+              },
+              "advancements": {
+                "wildlifespotter:spotting/root": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

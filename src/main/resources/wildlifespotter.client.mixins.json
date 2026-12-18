@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "jack.wildlifespotter.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AlexIconCenterMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

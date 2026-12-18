@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/milestone_expedition_leader",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "Seen Them All"
+    },
+    "description": {
+      "text": "Spot all 124 animals through a spyglass"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/seen_them_all"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "display": {
+    "icon": {
+      "id": "alexsmobs:tab_icon",
+      "components": {
+        "minecraft:custom_data": {
+          "DisplayEntityType": "alexsmobs:sea_bear",
+          "WildlifeSpotter": true,
+          "DisplayMobScale": 0.17
+        }
+      }
+    },
+    "title": {
+      "text": "Spotted: ",
+      "extra": [
+        {
+          "translate": "entity.alexsmobs.sea_bear"
+        }
+      ]
+    },
+    "description": {
+      "text": "Look at one through a spyglass. Bonus: only counts toward First Sighting"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "spotted": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific/player": {
+              "looking_at": {
+                "entity_type": "#wildlifespotter:sea_bear"
+              },
+              "advancements": {
+                "wildlifespotter:spotting/root": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/sea_bear"
+    ],
+    "function": "wildlifespotter:sea_bear_spotted"
+  }
+}

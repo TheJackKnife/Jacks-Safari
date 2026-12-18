@@ -1,0 +1,188 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Jack's Safari Guide"
+                  },
+                  "author": "Wolfe's MC Expanded",
+                  "generation": 0,
+                  "pages": [
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Jack's Safari\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "A field guide\n\n",
+                            "italic": true
+                          },
+                          {
+                            "text": "Spot all 124 animals from Alex's Mobs and Minecraft with a spyglass. Each new animal unlocks an advancement, and the more you find, the bigger the rewards."
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "How to Spot\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "1. Hold a spyglass.\n2. Right-click and hold to look through it.\n3. Put the animal in the middle of the view.\n\nEvery new kind of animal counts once. You get a pop-up when you spot one."
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Your Progress\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "Open your advancements (L) and pick the Jack's Safari tab. Spotted animals are lit up; missing ones are dark.\n\nYour progress is saved."
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Milestones\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "1  First Sighting\n10  Animal Lover\n25  Field Naturalist\n50  Seasoned Tracker\n75  Expedition Leader\n124  Seen Them All\n\nEach milestone gives items. From 10 on, you also get a trophy."
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Groups\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "Spot every animal in a group for a bonus reward and trophy:\n\nDown on the Farm\nStable Hand\nBest Friends\nHot Spots\nOut of This World\nSea Watcher"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Group Members\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "Down on the Farm\n",
+                            "bold": true
+                          },
+                          {
+                            "text": "Chicken, Cow, Pig, Rabbit, Sheep\n\n"
+                          },
+                          {
+                            "text": "Stable Hand\n",
+                            "bold": true
+                          },
+                          {
+                            "text": "Camel, Donkey, Horse, Llama, Mule\n\n"
+                          },
+                          {
+                            "text": "Best Friends\n",
+                            "bold": true
+                          },
+                          {
+                            "text": "Cat, Parrot, Wolf"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Hot Spots\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "All found in the Nether:\n\nStrider, Bone Serpent, Laviathan, Crimson Mosquito, Dropbear, Soul Vulture, Straddler, Stradpole, Warped Toad"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Out of This World\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "All found in the End:\n\nCosmaw, Cosmic Cod, Endergrade, Enderiophage, Mimicube, Spectre"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "",
+                        "extra": [
+                          {
+                            "text": "Sea Watcher\n\n",
+                            "bold": true,
+                            "color": "dark_green"
+                          },
+                          {
+                            "text": "Ocean and shore:\n\nBlobfish, Frilled Shark, Giant Squid, Cachalot Whale, Comb Jelly, Flying Fish, Hammerhead Shark, Mantis Shrimp, Mimic Octopus, Orca, Skelewag, Seal, Lobster, Seagull"
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "resolved": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

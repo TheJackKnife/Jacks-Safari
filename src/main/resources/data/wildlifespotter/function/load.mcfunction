@@ -1,0 +1,2 @@
+scoreboard objectives add wildlife_spotted dummy
+scoreboard objectives add wildlife_book_read minecraft.used:minecraft.written_book

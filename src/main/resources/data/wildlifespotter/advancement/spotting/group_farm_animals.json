@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:chicken_soup"
+    },
+    "title": {
+      "text": "Down on the Farm"
+    },
+    "description": {
+      "text": "Spot a chicken, cow, pig, rabbit and sheep"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/farm_animals"
+    ]
+  }
+}

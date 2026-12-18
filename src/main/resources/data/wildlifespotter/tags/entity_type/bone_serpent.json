@@ -1,0 +1,9 @@
+{
+  "values": [
+    "alexsmobs:bone_serpent",
+    {
+      "id": "alexsmobs:bone_serpent_part",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "wildlifespotter:spotting/milestone_field_naturalist",
+  "display": {
+    "icon": {
+      "id": "explorerscompass:explorerscompass"
+    },
+    "title": {
+      "text": "Seasoned Tracker"
+    },
+    "description": {
+      "text": "Spot 50 animals through a spyglass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "wildlifespotter:rewards/seasoned_tracker"
+    ]
+  }
+}

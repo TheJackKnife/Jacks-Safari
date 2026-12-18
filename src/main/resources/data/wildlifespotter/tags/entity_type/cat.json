@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:cat",
+    {
+      "id": "cozys-improved-cats:improved_cat",
+      "required": false
+    }
+  ]
+}
