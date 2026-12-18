@@ -22,7 +22,7 @@ import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.equipment.Equippable;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 public class Trophies implements ModInitializer {
@@ -58,7 +58,7 @@ public class Trophies implements ModInitializer {
         for (int i = 0; i < IDS.length; i++) {
             Identifier id = Identifier.fromNamespaceAndPath("wildlifespotter", IDS[i]);
             ResourceKey blockKey = ResourceKey.create(Registries.BLOCK, id);
-            TrophyBlock block = new TrophyBlock(Properties.of().strength(5.0F).sound(SoundType.METAL).noOcclusion().lightLevel(state -> 5).setId(blockKey));
+            TrophyBlock block = new TrophyBlock(Properties.of().strength(5.0F).sound(BlockSoundSets.METAL).noOcclusion().lightLevel(state -> 5).setId(blockKey));
             Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
             ResourceKey itemKey = ResourceKey.create(Registries.ITEM, id);
             ITEMS[i] = Registry.register(
